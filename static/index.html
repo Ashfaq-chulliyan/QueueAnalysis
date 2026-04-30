@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Banking Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="chat-wrapper">
+    <div class="chat-header">
+      <div class="logo-area">
+        <div class="avatar">🤖</div>
+        <div class="title">
+          <h1>Banking Assistant</h1>
+          <p>Ready to help</p>
+        </div>
+      </div>
+      <button id="resetBtn" class="reset-btn" title="New conversation">
+        ❌
+      </button>
+    </div>
+
+    <div class="messages" id="messages">
+      <div class="message bot">
+        <div class="bubble">Hello! I'm your banking assistant. How can I help you today?</div>
+        <span class="timestamp">ChatBot</span>
+      </div>
+    </div>
+
+    <div class="suggestions" id="suggestions">
+      <button class="suggestion-btn" data-msg="I want to book a token">📅 Book token</button>
+      <button class="suggestion-btn" data-msg="check token status">🔍 Token status</button>
+      <button class="suggestion-btn" data-msg="Help">💬 Help</button>
+      <button class="suggestion-btn" data-msg="أريد حجز موعد لسحب نقدي">📅 أريد حجز موعد لسحب نقدي</button>        
+      <button class="suggestion-btn" data-msg="مساعدة">💬 مساعدة</button>
+
+    </div>
+
+    <div class="input-area">
+      <button class="icon-btn" id="locationBtn" title="Share my location">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+          <circle cx="12" cy="9" r="2.5"/>
+        </svg>
+      </button>
+      <input type="text" id="messageInput" placeholder="Type your message..." autocomplete="off">
+      <button class="send-btn" id="sendBtn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="22" y1="2" x2="11" y2="13"/>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
